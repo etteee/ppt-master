@@ -194,3 +194,4 @@ skills/ppt-master/templates/layouts/*/exports/
 
 # Personal template library (preserved across repository updates)
 /skills/ppt-master/templates/local/
+/skills/ppt-master/templates/decks/AE/examples

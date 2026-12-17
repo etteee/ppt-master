@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, &quot;微软雅黑&quot;, sans-serif" data-pptx-master="ae-content" data-pptx-master-name="AE Content" data-pptx-layout="org-map" data-pptx-layout-name="Org Map" data-ae-narrative-role="evidence" data-ae-visual="diagram" data-ae-page-job="用组织/人才地图说明布局、角色和协同关系。">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="page-title" data-ae-claim-title="true" data-pptx-bounds="0 0 1280 60">
+<rect x="0" y="0" width="1280" height="60" fill="#C7000B" stroke="none" stroke-width="1" />
+<text x="26.46" y="37" text-anchor="start" xml:space="preserve" font-size="24pt" fill="#FFFFFF" font-weight="bold" data-pptx-frame="26.46 3.40 344.96 43.20">{{PAGE_TITLE}}</text>
+</g>
+<g id="conclusion" data-ae-core-claim="true" data-pptx-bounds="24 88 1232 44"><rect x="24" y="88" width="4" height="44" fill="#C7000B" stroke="none" stroke-width="1" /><text x="40" y="116" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="40.00 90.80 258.72 32.40">{{CONCLUSION}}</text></g>
+<g id="kpi-chip-1" data-pptx-bounds="24 148 296 80">
+<rect x="24" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="40" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="40.00 148.80 431.20 50.40">{{KPI_1_VALUE}}</text>
+<text x="40" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="40.00 192.40 215.60 25.20">{{KPI_1_LABEL}}</text>
+</g>
+<g id="kpi-chip-2" data-pptx-bounds="336 148 296 80">
+<rect x="336" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="352" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="352.00 148.80 431.20 50.40">{{KPI_2_VALUE}}</text>
+<text x="352" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="352.00 192.40 215.60 25.20">{{KPI_2_LABEL}}</text>
+</g>
+<g id="kpi-chip-3" data-pptx-bounds="648 148 296 80">
+<rect x="648" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="664" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="664.00 148.80 431.20 50.40">{{KPI_3_VALUE}}</text>
+<text x="664" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="664.00 192.40 215.60 25.20">{{KPI_3_LABEL}}</text>
+</g>
+<g id="kpi-chip-4" data-pptx-bounds="960 148 296 80">
+<rect x="960" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="976" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="976.00 148.80 304.00 50.40">{{KPI_4_VALUE}}</text>
+<text x="976" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="976.00 192.40 215.60 25.20">{{KPI_4_LABEL}}</text>
+</g>
+<g id="org-map" data-pptx-bounds="24 244 1232 280">
+<rect x="24" y="244" width="1232" height="280" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="40" y="272" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="40.00 246.80 240.24 32.40">{{MAP_TITLE}}</text>
+<line x1="180" y1="340" x2="640" y2="460" stroke="#E5E5E5" stroke-width="1" />
+<circle cx="180" cy="340" r="8" fill="#C7000B" />
+<text x="180" y="322" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="108.13 302.40 143.73 25.20">{{CITY_1}}</text>
+<text x="180" y="372" text-anchor="middle" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="32.16 346.80 295.68 32.40">{{CITY_1_VALUE}}</text>
+<text x="180" y="394" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="72.20 374.40 215.60 25.20">{{CITY_1_ROLE}}</text>
+<line x1="400" y1="310" x2="640" y2="460" stroke="#E5E5E5" stroke-width="1" />
+<circle cx="400" cy="310" r="8" fill="#C7000B" />
+<text x="400" y="292" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="328.13 272.40 143.73 25.20">{{CITY_2}}</text>
+<text x="400" y="342" text-anchor="middle" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="252.16 316.80 295.68 32.40">{{CITY_2_VALUE}}</text>
+<text x="400" y="364" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="292.20 344.40 215.60 25.20">{{CITY_2_ROLE}}</text>
+<line x1="640" y1="380" x2="640" y2="460" stroke="#E5E5E5" stroke-width="1" />
+<circle cx="640" cy="380" r="8" fill="#C7000B" />
+<text x="640" y="362" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="568.13 342.40 143.73 25.20">{{CITY_3}}</text>
+<text x="640" y="412" text-anchor="middle" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="492.16 386.80 295.68 32.40">{{CITY_3_VALUE}}</text>
+<text x="640" y="434" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="532.20 414.40 215.60 25.20">{{CITY_3_ROLE}}</text>
+<line x1="880" y1="320" x2="640" y2="460" stroke="#E5E5E5" stroke-width="1" />
+<circle cx="880" cy="320" r="8" fill="#C7000B" />
+<text x="880" y="302" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="808.13 282.40 143.73 25.20">{{CITY_4}}</text>
+<text x="880" y="352" text-anchor="middle" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="732.16 326.80 295.68 32.40">{{CITY_4_VALUE}}</text>
+<text x="880" y="374" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="772.20 354.40 215.60 25.20">{{CITY_4_ROLE}}</text>
+<line x1="1100" y1="360" x2="640" y2="460" stroke="#E5E5E5" stroke-width="1" />
+<circle cx="1100" cy="360" r="8" fill="#C7000B" />
+<text x="1100" y="342" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="1028.13 322.40 143.73 25.20">{{CITY_5}}</text>
+<text x="1100" y="392" text-anchor="middle" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="952.16 366.80 295.68 32.40">{{CITY_5_VALUE}}</text>
+<text x="1100" y="414" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="992.20 394.40 215.60 25.20">{{CITY_5_ROLE}}</text>
+<circle cx="640" cy="460" r="12" fill="#C7000B" />
+<text x="640" y="486" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="560.95 466.40 158.11 25.20">{{MAP_HUB}}</text>
+<line x1="24" y1="500" x2="1256" y2="500" stroke="#E5E5E5" stroke-width="1" />
+<circle cx="44" cy="514" r="4" fill="#C7000B" />
+<text x="56" y="520" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="56.00 500.40 229.97 25.20">{{MAP_LEGEND_1}}</text>
+<line x1="180" y1="514" x2="210" y2="514" stroke="#E5E5E5" stroke-width="1" />
+<text x="218" y="520" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="218.00 500.40 229.97 25.20">{{MAP_LEGEND_2}}</text>
+<text x="400" y="520" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="400.00 500.40 172.48 25.20">{{MAP_NOTE}}</text>
+</g>
+<g id="action-bar" data-pptx-bounds="24 556 1232 104"><rect x="24" y="556" width="1232" height="104" fill="#F7F7F7" stroke="none" stroke-width="1" /><rect x="24" y="556" width="4" height="104" fill="#C7000B" stroke="none" stroke-width="1" /><text x="48" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="48.00 594.40 186.85 25.20">{{INSIGHT_1}}</text><text x="456" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="456.00 594.40 186.85 25.20">{{INSIGHT_2}}</text><text x="864" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="864.00 594.40 186.85 25.20">{{INSIGHT_3}}</text></g>
+</svg>

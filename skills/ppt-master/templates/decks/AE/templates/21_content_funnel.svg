@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, &quot;微软雅黑&quot;, sans-serif" data-pptx-master="ae-content" data-pptx-master-name="AE Content" data-pptx-layout="funnel" data-pptx-layout-name="Funnel" data-ae-narrative-role="evidence" data-ae-visual="flow" data-ae-page-job="用漏斗说明转化、流失和优化重点。">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="page-title" data-ae-claim-title="true" data-pptx-bounds="0 0 1280 60">
+<rect x="0" y="0" width="1280" height="60" fill="#C7000B" stroke="none" stroke-width="1" />
+<text x="26.46" y="37" text-anchor="start" xml:space="preserve" font-size="24pt" fill="#FFFFFF" font-weight="bold" data-pptx-frame="26.46 3.40 344.96 43.20">{{PAGE_TITLE}}</text>
+</g>
+<g id="conclusion" data-ae-core-claim="true" data-pptx-bounds="24 88 1232 44"><rect x="24" y="88" width="4" height="44" fill="#C7000B" stroke="none" stroke-width="1" /><text x="40" y="116" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="40.00 90.80 258.72 32.40">{{CONCLUSION}}</text></g>
+<g id="kpi-chip-1" data-pptx-bounds="24 148 296 80">
+<rect x="24" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="40" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="40.00 148.80 431.20 50.40">{{KPI_1_VALUE}}</text>
+<text x="40" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="40.00 192.40 215.60 25.20">{{KPI_1_LABEL}}</text>
+</g>
+<g id="kpi-chip-2" data-pptx-bounds="336 148 296 80">
+<rect x="336" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="352" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="352.00 148.80 431.20 50.40">{{KPI_2_VALUE}}</text>
+<text x="352" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="352.00 192.40 215.60 25.20">{{KPI_2_LABEL}}</text>
+</g>
+<g id="kpi-chip-3" data-pptx-bounds="648 148 296 80">
+<rect x="648" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="664" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="664.00 148.80 431.20 50.40">{{KPI_3_VALUE}}</text>
+<text x="664" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="664.00 192.40 215.60 25.20">{{KPI_3_LABEL}}</text>
+</g>
+<g id="kpi-chip-4" data-pptx-bounds="960 148 296 80">
+<rect x="960" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="976" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="976.00 148.80 304.00 50.40">{{KPI_4_VALUE}}</text>
+<text x="976" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="976.00 192.40 215.60 25.20">{{KPI_4_LABEL}}</text>
+</g>
+<g id="funnel" data-pptx-bounds="24 244 1232 312">
+<g id="funnel-1" data-pptx-bounds="90.0 260 1100 52">
+<rect x="90.0" y="260" width="1100" height="52" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<circle cx="102.0" cy="286" r="4" fill="#C7000B" opacity="0.6" />
+<text x="114.0" y="282" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="114.00 256.80 221.76 32.40">{{FUNNEL_1}}</text>
+<text x="1174.0" y="284" text-anchor="end" xml:space="preserve" font-size="28pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="656.56 244.80 517.44 50.40">{{FUNNEL_1_VALUE}}</text>
+<text x="114.0" y="306" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="114.00 286.40 244.35 25.20">{{FUNNEL_1_DESC}}</text>
+</g>
+<line x1="624" y1="312" x2="624" y2="320" stroke="#E5E5E5" stroke-width="1" />
+<text x="624" y="332" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="552.13 312.40 143.73 25.20">{{CONV_1}}</text>
+<g id="funnel-2" data-pptx-bounds="215.0 336 850 52">
+<rect x="215.0" y="336" width="850" height="52" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<circle cx="227.0" cy="362" r="4" fill="#C7000B" opacity="0.6" />
+<text x="239.0" y="358" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="239.00 332.80 221.76 32.40">{{FUNNEL_2}}</text>
+<text x="1049.0" y="360" text-anchor="end" xml:space="preserve" font-size="28pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="531.56 320.80 517.44 50.40">{{FUNNEL_2_VALUE}}</text>
+<text x="239.0" y="382" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="239.00 362.40 244.35 25.20">{{FUNNEL_2_DESC}}</text>
+</g>
+<line x1="624" y1="388" x2="624" y2="396" stroke="#E5E5E5" stroke-width="1" />
+<text x="624" y="408" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="552.13 388.40 143.73 25.20">{{CONV_2}}</text>
+<g id="funnel-3" data-pptx-bounds="340.0 412 600 52">
+<rect x="340.0" y="412" width="600" height="52" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+<circle cx="352.0" cy="438" r="4" fill="#C7000B" opacity="0.6" />
+<text x="364.0" y="434" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="364.00 408.80 221.76 32.40">{{FUNNEL_3}}</text>
+<text x="924.0" y="436" text-anchor="end" xml:space="preserve" font-size="28pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="406.56 396.80 517.44 50.40">{{FUNNEL_3_VALUE}}</text>
+<text x="364.0" y="458" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="364.00 438.40 244.35 25.20">{{FUNNEL_3_DESC}}</text>
+</g>
+<line x1="624" y1="464" x2="624" y2="472" stroke="#E5E5E5" stroke-width="1" />
+<text x="624" y="484" text-anchor="middle" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="552.13 464.40 143.73 25.20">{{CONV_3}}</text>
+<g id="funnel-4" data-pptx-bounds="465.0 488 350 52">
+<rect x="465.0" y="488" width="350" height="52" fill="#FFFFFF" stroke="#C7000B" stroke-width="2" />
+<circle cx="477.0" cy="514" r="4" fill="#C7000B" opacity="0.6" />
+<text x="489.0" y="510" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="489.00 484.80 221.76 32.40">{{FUNNEL_4}}</text>
+<text x="799.0" y="512" text-anchor="end" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="281.56 472.80 517.44 50.40">{{FUNNEL_4_VALUE}}</text>
+<text x="489.0" y="534" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="489.00 514.40 244.35 25.20">{{FUNNEL_4_DESC}}</text>
+</g>
+<line x1="24" y1="540" x2="1256" y2="540" stroke="#E5E5E5" stroke-width="1" />
+<text x="24" y="550" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="24.00 530.40 215.60 25.20">{{FUNNEL_NOTE}}</text>
+<line x1="24" y1="556" x2="1256" y2="556" stroke="#E5E5E5" stroke-width="1" />
+</g>
+<g id="action-bar" data-pptx-bounds="24 556 1232 104"><rect x="24" y="556" width="1232" height="104" fill="#F7F7F7" stroke="none" stroke-width="1" /><rect x="24" y="556" width="4" height="104" fill="#C7000B" stroke="none" stroke-width="1" /><text x="48" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="48.00 594.40 186.85 25.20">{{INSIGHT_1}}</text><text x="456" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="456.00 594.40 186.85 25.20">{{INSIGHT_2}}</text><text x="864" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="864.00 594.40 186.85 25.20">{{INSIGHT_3}}</text></g>
+</svg>

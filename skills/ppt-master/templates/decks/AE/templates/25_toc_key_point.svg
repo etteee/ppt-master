@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, &quot;微软雅黑&quot;, sans-serif" data-pptx-master="ae-content" data-pptx-master-name="AE Content" data-pptx-layout="agenda-key-point" data-pptx-layout-name="Agenda + Key Point" data-ae-narrative-role="agenda" data-ae-visual="index" data-ae-density="breathing" data-ae-page-job="目录不仅列章节，还要给出每章的执行手段 Key Point。">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="page-title" data-pptx-bounds="0 0 1280 60">
+<rect x="0" y="0" width="1280" height="60" fill="#C7000B" stroke="none" stroke-width="1" />
+<text x="26.46" y="37" text-anchor="start" xml:space="preserve" font-size="24pt" fill="#FFFFFF" font-weight="bold" data-pptx-frame="26.46 3.40 344.96 43.20">{{PAGE_TITLE}}</text>
+</g>
+<g id="toc-list" data-pptx-bounds="24 100 1232 520">
+<text x="24" y="150" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="24.00 110.80 344.96 50.40">{{TOC_1_NO}}</text>
+<text x="100" y="150" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="100.00 124.80 277.20 32.40">{{TOC_1_TITLE}}</text>
+<text x="420" y="150" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="420.00 130.40 273.09 25.20">{{TOC_1_KEY_POINT}}</text>
+<line x1="24" y1="174" x2="1256" y2="174" stroke="#E5E5E5" stroke-width="1" />
+<text x="24" y="250" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="24.00 210.80 344.96 50.40">{{TOC_2_NO}}</text>
+<text x="100" y="250" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="100.00 224.80 277.20 32.40">{{TOC_2_TITLE}}</text>
+<text x="420" y="250" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="420.00 230.40 273.09 25.20">{{TOC_2_KEY_POINT}}</text>
+<line x1="24" y1="274" x2="1256" y2="274" stroke="#E5E5E5" stroke-width="1" />
+<text x="24" y="350" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="24.00 310.80 344.96 50.40">{{TOC_3_NO}}</text>
+<text x="100" y="350" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="100.00 324.80 277.20 32.40">{{TOC_3_TITLE}}</text>
+<text x="420" y="350" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="420.00 330.40 273.09 25.20">{{TOC_3_KEY_POINT}}</text>
+<line x1="24" y1="374" x2="1256" y2="374" stroke="#E5E5E5" stroke-width="1" />
+<text x="24" y="450" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="24.00 410.80 344.96 50.40">{{TOC_4_NO}}</text>
+<text x="100" y="450" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="100.00 424.80 277.20 32.40">{{TOC_4_TITLE}}</text>
+<text x="420" y="450" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="420.00 430.40 273.09 25.20">{{TOC_4_KEY_POINT}}</text>
+<line x1="24" y1="474" x2="1256" y2="474" stroke="#E5E5E5" stroke-width="1" />
+<text x="24" y="550" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="24.00 510.80 344.96 50.40">{{TOC_5_NO}}</text>
+<text x="100" y="550" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="100.00 524.80 277.20 32.40">{{TOC_5_TITLE}}</text>
+<text x="420" y="550" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="420.00 530.40 273.09 25.20">{{TOC_5_KEY_POINT}}</text>
+<line x1="24" y1="574" x2="1256" y2="574" stroke="#E5E5E5" stroke-width="1" />
+</g>
+</svg>

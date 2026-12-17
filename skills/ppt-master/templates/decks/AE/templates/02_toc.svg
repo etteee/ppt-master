@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, &quot;微软雅黑&quot;, sans-serif" data-pptx-master="ae-content" data-pptx-master-name="AE Content" data-pptx-layout="agenda" data-pptx-layout-name="Agenda" data-ae-narrative-role="agenda" data-ae-visual="index" data-ae-page-job="给出全篇结构与每章 Key Point，让读者一眼看到汇报主线。">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="page-title" data-pptx-bounds="0 0 1280 60">
+<rect x="0" y="0" width="1280" height="60" fill="#C7000B" stroke="none" stroke-width="1" />
+<text x="26.46" y="37" text-anchor="start" xml:space="preserve" font-size="24pt" fill="#FFFFFF" font-weight="bold" data-pptx-frame="26.46 3.40 344.96 43.20">{{PAGE_TITLE}}</text>
+</g>
+<g id="toc-list" data-pptx-bounds="24 100 1232 520">
+<text x="24" y="170" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#C7000B" font-weight="bold" data-pptx-frame="24.00 150.40 172.48 25.20">{{TOC_1_NO}}</text>
+<text x="90" y="170" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="90.00 144.80 277.20 32.40">{{TOC_1_TITLE}}</text>
+<text x="90" y="196" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="90.00 176.40 172.48 25.20">{{TOC_1_EN}}</text>
+<line x1="24" y1="214" x2="1256" y2="214" stroke="#E5E5E5" stroke-width="1" />
+<text x="24" y="266" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#C7000B" font-weight="bold" data-pptx-frame="24.00 246.40 172.48 25.20">{{TOC_2_NO}}</text>
+<text x="90" y="266" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="90.00 240.80 277.20 32.40">{{TOC_2_TITLE}}</text>
+<text x="90" y="292" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="90.00 272.40 172.48 25.20">{{TOC_2_EN}}</text>
+<line x1="24" y1="310" x2="1256" y2="310" stroke="#E5E5E5" stroke-width="1" />
+<text x="24" y="362" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#C7000B" font-weight="bold" data-pptx-frame="24.00 342.40 172.48 25.20">{{TOC_3_NO}}</text>
+<text x="90" y="362" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="90.00 336.80 277.20 32.40">{{TOC_3_TITLE}}</text>
+<text x="90" y="388" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="90.00 368.40 172.48 25.20">{{TOC_3_EN}}</text>
+<line x1="24" y1="406" x2="1256" y2="406" stroke="#E5E5E5" stroke-width="1" />
+<text x="24" y="458" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#C7000B" font-weight="bold" data-pptx-frame="24.00 438.40 172.48 25.20">{{TOC_4_NO}}</text>
+<text x="90" y="458" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="90.00 432.80 277.20 32.40">{{TOC_4_TITLE}}</text>
+<text x="90" y="484" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="90.00 464.40 172.48 25.20">{{TOC_4_EN}}</text>
+<line x1="24" y1="502" x2="1256" y2="502" stroke="#E5E5E5" stroke-width="1" />
+<text x="24" y="554" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#C7000B" font-weight="bold" data-pptx-frame="24.00 534.40 172.48 25.20">{{TOC_5_NO}}</text>
+<text x="90" y="554" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="90.00 528.80 277.20 32.40">{{TOC_5_TITLE}}</text>
+<text x="90" y="580" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="90.00 560.40 172.48 25.20">{{TOC_5_EN}}</text>
+<line x1="24" y1="598" x2="1256" y2="598" stroke="#E5E5E5" stroke-width="1" />
+</g>
+</svg>

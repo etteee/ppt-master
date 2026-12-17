@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, &quot;微软雅黑&quot;, sans-serif" data-pptx-master="ae-content" data-pptx-master-name="AE Content" data-pptx-layout="card-grid" data-pptx-layout-name="Card Grid" data-ae-narrative-role="evidence" data-ae-visual="diagram" data-ae-page-job="用并列卡片证明三线能力的覆盖面和责任分工。">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="page-title" data-ae-claim-title="true" data-pptx-bounds="0 0 1280 60">
+<rect x="0" y="0" width="1280" height="60" fill="#C7000B" stroke="none" stroke-width="1" />
+<text x="26.46" y="37" text-anchor="start" xml:space="preserve" font-size="24pt" fill="#FFFFFF" font-weight="bold" data-pptx-frame="26.46 3.40 344.96 43.20">{{PAGE_TITLE}}</text>
+</g>
+<g id="conclusion" data-ae-core-claim="true" data-pptx-bounds="24 88 1232 44"><rect x="24" y="88" width="4" height="44" fill="#C7000B" stroke="none" stroke-width="1" /><text x="40" y="116" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="40.00 90.80 258.72 32.40">{{CONCLUSION}}</text></g>
+<g id="card-1" data-pptx-bounds="24 148 400 180">
+<rect x="24" y="148" width="400" height="180" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+<rect x="28" y="186" width="8" height="8" fill="#C7000B" stroke="none" />
+<text x="44" y="198" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="44.00 171.20 373.71 32.40">{{CARD_1_NO}}</text>
+<text x="44" y="234" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="44.00 208.80 295.68 32.40">{{CARD_1_TITLE}}</text>
+<text x="44" y="264" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 244.40 244.35 25.20">{{CARD_1_LINE_1}}</text>
+<text x="44" y="290" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 270.40 244.35 25.20">{{CARD_1_LINE_2}}</text>
+<text x="44" y="316" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 296.40 244.35 25.20">{{CARD_1_LINE_3}}</text>
+</g>
+<g id="card-2" data-pptx-bounds="440 148 400 180">
+<rect x="440" y="148" width="400" height="180" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+<rect x="444" y="186" width="8" height="8" fill="#C7000B" stroke="none" />
+<text x="460" y="198" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="460.00 171.20 373.71 32.40">{{CARD_2_NO}}</text>
+<text x="460" y="234" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="460.00 208.80 295.68 32.40">{{CARD_2_TITLE}}</text>
+<text x="460" y="264" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 244.40 244.35 25.20">{{CARD_2_LINE_1}}</text>
+<text x="460" y="290" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 270.40 244.35 25.20">{{CARD_2_LINE_2}}</text>
+<text x="460" y="316" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 296.40 244.35 25.20">{{CARD_2_LINE_3}}</text>
+</g>
+<g id="card-3" data-pptx-bounds="856 148 400 180">
+<rect x="856" y="148" width="400" height="180" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+<rect x="860" y="186" width="8" height="8" fill="#C7000B" stroke="none" />
+<text x="876" y="198" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="876.00 171.20 373.71 32.40">{{CARD_3_NO}}</text>
+<text x="876" y="234" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="876.00 208.80 295.68 32.40">{{CARD_3_TITLE}}</text>
+<text x="876" y="264" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 244.40 244.35 25.20">{{CARD_3_LINE_1}}</text>
+<text x="876" y="290" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 270.40 244.35 25.20">{{CARD_3_LINE_2}}</text>
+<text x="876" y="316" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 296.40 244.35 25.20">{{CARD_3_LINE_3}}</text>
+</g>
+<g id="card-4" data-pptx-bounds="24 344 400 180">
+<rect x="24" y="344" width="400" height="180" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+<rect x="28" y="382" width="8" height="8" fill="#C7000B" stroke="none" />
+<text x="44" y="394" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="44.00 367.20 373.71 32.40">{{CARD_4_NO}}</text>
+<text x="44" y="430" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="44.00 404.80 295.68 32.40">{{CARD_4_TITLE}}</text>
+<text x="44" y="460" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 440.40 244.35 25.20">{{CARD_4_LINE_1}}</text>
+<text x="44" y="486" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 466.40 244.35 25.20">{{CARD_4_LINE_2}}</text>
+<text x="44" y="512" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 492.40 244.35 25.20">{{CARD_4_LINE_3}}</text>
+</g>
+<g id="card-5" data-pptx-bounds="440 344 400 180">
+<rect x="440" y="344" width="400" height="180" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+<rect x="444" y="382" width="8" height="8" fill="#C7000B" stroke="none" />
+<text x="460" y="394" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="460.00 367.20 373.71 32.40">{{CARD_5_NO}}</text>
+<text x="460" y="430" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="460.00 404.80 295.68 32.40">{{CARD_5_TITLE}}</text>
+<text x="460" y="460" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 440.40 244.35 25.20">{{CARD_5_LINE_1}}</text>
+<text x="460" y="486" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 466.40 244.35 25.20">{{CARD_5_LINE_2}}</text>
+<text x="460" y="512" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 492.40 244.35 25.20">{{CARD_5_LINE_3}}</text>
+</g>
+<g id="card-6" data-pptx-bounds="856 344 400 180">
+<rect x="856" y="344" width="400" height="180" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+<rect x="860" y="382" width="8" height="8" fill="#C7000B" stroke="none" />
+<text x="876" y="394" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#C7000B" font-weight="bold" data-pptx-frame="876.00 367.20 373.71 32.40">{{CARD_6_NO}}</text>
+<text x="876" y="430" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="876.00 404.80 295.68 32.40">{{CARD_6_TITLE}}</text>
+<text x="876" y="460" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 440.40 244.35 25.20">{{CARD_6_LINE_1}}</text>
+<text x="876" y="486" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 466.40 244.35 25.20">{{CARD_6_LINE_2}}</text>
+<text x="876" y="512" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 492.40 244.35 25.20">{{CARD_6_LINE_3}}</text>
+</g>
+<g id="action-bar" data-pptx-bounds="24 540 1232 120"><rect x="24" y="540" width="1232" height="120" fill="#F7F7F7" stroke="none" stroke-width="1" /><rect x="24" y="540" width="4" height="120" fill="#C7000B" stroke="none" stroke-width="1" /><text x="48" y="606.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="48.00 586.40 186.85 25.20">{{INSIGHT_1}}</text><text x="456" y="606.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="456.00 586.40 186.85 25.20">{{INSIGHT_2}}</text><text x="864" y="606.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="864.00 586.40 186.85 25.20">{{INSIGHT_3}}</text></g>
+</svg>

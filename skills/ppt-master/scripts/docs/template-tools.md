@@ -124,6 +124,24 @@ each selector produces a `source: mirror-text-slot` row using the source text
 frame or measured geometry and effective typography. Empty results include a
 `note`. Invalid bounds are reported as unavailable data, never as checker findings.
 
+## `validate_ae_deck.py`
+
+```bash
+python3 skills/ppt-master/scripts/validate_ae_deck.py "<template_workspace>" --template
+python3 skills/ppt-master/scripts/validate_ae_deck.py "<project_path>" --project
+```
+
+AE deck narrative/expression gate. Template mode checks every SVG root for
+`data-ae-narrative-role`, `data-ae-page-job`, and `data-ae-visual`; content
+pages must carry exactly one `data-ae-claim-title="true"` title group and one
+`data-ae-core-claim="true"` conclusion group; content pages must meet the
+visible-element, text-element, text-character, text-ratio, and non-text-visual
+thresholds; the design spec must contain the Narrative & Expression Contract
+and Narrative Spine. Project mode additionally requires
+`narrative_outline.json` with per-page `job`, `role`, and `link_from_previous`,
+so page-to-page logic is recorded rather than implied. Exit status is non-zero
+on any error; warnings are advisory.
+
 ## `template_preview_pptx.py`
 
 ```bash

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, &quot;微软雅黑&quot;, sans-serif" data-pptx-master="ae-content" data-pptx-master-name="AE Content" data-pptx-layout="roadmap" data-pptx-layout-name="Gantt Roadmap" data-ae-narrative-role="evidence" data-ae-visual="flow" data-ae-page-job="用甘特路线图说明工作流、季度节奏和里程碑。">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="page-title" data-ae-claim-title="true" data-pptx-bounds="0 0 1280 60">
+<rect x="0" y="0" width="1280" height="60" fill="#C7000B" stroke="none" stroke-width="1" />
+<text x="26.46" y="37" text-anchor="start" xml:space="preserve" font-size="24pt" fill="#FFFFFF" font-weight="bold" data-pptx-frame="26.46 3.40 344.96 43.20">{{PAGE_TITLE}}</text>
+</g>
+<g id="conclusion" data-ae-core-claim="true" data-pptx-bounds="24 88 1232 44"><rect x="24" y="88" width="4" height="44" fill="#C7000B" stroke="none" stroke-width="1" /><text x="40" y="116" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="40.00 90.80 258.72 32.40">{{CONCLUSION}}</text></g>
+<g id="kpi-chip-1" data-pptx-bounds="24 148 296 80">
+<rect x="24" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="40" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="40.00 148.80 431.20 50.40">{{KPI_1_VALUE}}</text>
+<text x="40" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="40.00 192.40 215.60 25.20">{{KPI_1_LABEL}}</text>
+</g>
+<g id="kpi-chip-2" data-pptx-bounds="336 148 296 80">
+<rect x="336" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="352" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="352.00 148.80 431.20 50.40">{{KPI_2_VALUE}}</text>
+<text x="352" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="352.00 192.40 215.60 25.20">{{KPI_2_LABEL}}</text>
+</g>
+<g id="kpi-chip-3" data-pptx-bounds="648 148 296 80">
+<rect x="648" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="664" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="664.00 148.80 431.20 50.40">{{KPI_3_VALUE}}</text>
+<text x="664" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="664.00 192.40 215.60 25.20">{{KPI_3_LABEL}}</text>
+</g>
+<g id="kpi-chip-4" data-pptx-bounds="960 148 296 80">
+<rect x="960" y="148" width="296" height="80" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="976" y="188" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="976.00 148.80 304.00 50.40">{{KPI_4_VALUE}}</text>
+<text x="976" y="212" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="976.00 192.40 215.60 25.20">{{KPI_4_LABEL}}</text>
+</g>
+<g id="gantt" data-pptx-bounds="24 244 1232 280">
+<text x="361.0" y="268" text-anchor="middle" xml:space="preserve" font-size="18pt" fill="#6B6B6B" font-weight="bold" data-pptx-frame="305.56 242.80 110.88 32.40">{{Q1}}</text>
+<line x1="240" y1="278" x2="240" y2="524" stroke="#E5E5E5" stroke-width="1" />
+<text x="619.0" y="268" text-anchor="middle" xml:space="preserve" font-size="18pt" fill="#6B6B6B" font-weight="bold" data-pptx-frame="563.56 242.80 110.88 32.40">{{Q2}}</text>
+<line x1="498" y1="278" x2="498" y2="524" stroke="#E5E5E5" stroke-width="1" />
+<text x="877.0" y="268" text-anchor="middle" xml:space="preserve" font-size="18pt" fill="#6B6B6B" font-weight="bold" data-pptx-frame="821.56 242.80 110.88 32.40">{{Q3}}</text>
+<line x1="756" y1="278" x2="756" y2="524" stroke="#E5E5E5" stroke-width="1" />
+<text x="1135.0" y="268" text-anchor="middle" xml:space="preserve" font-size="18pt" fill="#6B6B6B" font-weight="bold" data-pptx-frame="1079.56 242.80 110.88 32.40">{{Q4}}</text>
+<line x1="1014" y1="278" x2="1014" y2="524" stroke="#E5E5E5" stroke-width="1" />
+<rect x="24" y="284" width="200" height="52" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="36" y="316" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="36.00 296.40 114.99 25.20">{{WS_1}}</text>
+<rect x="240" y="296" width="484" height="28" fill="#F2F2F2" stroke="none" stroke-width="1" />
+<text x="252" y="316" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="252.00 296.40 158.11 25.20">{{GANTT_1}}</text>
+<rect x="712" y="302" width="16" height="16" fill="#C7000B" transform="rotate(45 720 310)" />
+<text x="730" y="316" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="730.00 296.40 143.73 25.20">{{MILE_1}}</text>
+<rect x="24" y="344" width="200" height="52" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="36" y="376" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="36.00 356.40 114.99 25.20">{{WS_2}}</text>
+<rect x="482" y="356" width="484" height="28" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="494" y="376" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="494.00 356.40 158.11 25.20">{{GANTT_2}}</text>
+<rect x="954" y="362" width="16" height="16" fill="#C7000B" transform="rotate(45 962 370)" />
+<text x="972" y="376" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="972.00 356.40 143.73 25.20">{{MILE_2}}</text>
+<rect x="24" y="404" width="200" height="52" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="36" y="436" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="36.00 416.40 114.99 25.20">{{WS_3}}</text>
+<rect x="724" y="416" width="484" height="28" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="736" y="436" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="736.00 416.40 158.11 25.20">{{GANTT_3}}</text>
+<rect x="1196" y="422" width="16" height="16" fill="#C7000B" transform="rotate(45 1204 430)" />
+<text x="1214" y="436" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="1214.00 416.40 66.00 25.20">{{MILE_3}}</text>
+<rect x="24" y="464" width="200" height="52" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="36" y="496" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="36.00 476.40 114.99 25.20">{{WS_4}}</text>
+<rect x="966" y="476" width="242" height="28" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="978" y="496" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="978.00 476.40 158.11 25.20">{{GANTT_4}}</text>
+<rect x="1196" y="482" width="16" height="16" fill="#C7000B" transform="rotate(45 1204 490)" />
+<text x="1214" y="496" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="1214.00 476.40 66.00 25.20">{{MILE_4}}</text>
+</g>
+<text x="24" y="540" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="24.00 520.40 229.97 25.20">{{ROADMAP_NOTE}}</text>
+<g id="action-bar" data-pptx-bounds="24 556 1232 104"><rect x="24" y="556" width="1232" height="104" fill="#F7F7F7" stroke="none" stroke-width="1" /><rect x="24" y="556" width="4" height="104" fill="#C7000B" stroke="none" stroke-width="1" /><text x="48" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="48.00 594.40 186.85 25.20">{{INSIGHT_1}}</text><text x="456" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="456.00 594.40 186.85 25.20">{{INSIGHT_2}}</text><text x="864" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="864.00 594.40 186.85 25.20">{{INSIGHT_3}}</text></g>
+</svg>

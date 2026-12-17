@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, &quot;微软雅黑&quot;, sans-serif" data-pptx-master="ae-content" data-pptx-master-name="AE Content" data-pptx-layout="kpi-insight" data-pptx-layout-name="KPI + Insight" data-ae-narrative-role="evidence" data-ae-visual="chart" data-ae-page-job="用 KPI 与三列洞察证明目标、差距和关键判断。">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="page-title" data-ae-claim-title="true" data-pptx-bounds="0 0 1280 60">
+<rect x="0" y="0" width="1280" height="60" fill="#C7000B" stroke="none" stroke-width="1" />
+<text x="26.46" y="37" text-anchor="start" xml:space="preserve" font-size="24pt" fill="#FFFFFF" font-weight="bold" data-pptx-frame="26.46 3.40 344.96 43.20">{{PAGE_TITLE}}</text>
+</g>
+<g id="conclusion" data-ae-core-claim="true" data-pptx-bounds="24 88 1232 44"><rect x="24" y="88" width="4" height="44" fill="#C7000B" stroke="none" stroke-width="1" /><text x="40" y="116" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="40.00 90.80 258.72 32.40">{{CONCLUSION}}</text></g>
+<g id="kpi-chip-1" data-pptx-bounds="24 148 240 110">
+<rect x="24" y="148" width="240" height="110" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="40" y="198" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="40.00 158.80 431.20 50.40">{{KPI_1_VALUE}}</text>
+<text x="40" y="224" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="40.00 204.40 215.60 25.20">{{KPI_1_LABEL}}</text>
+<text x="40" y="246" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="40.00 226.40 229.97 25.20">{{KPI_1_CHANGE}}</text>
+</g>
+<g id="kpi-chip-2" data-pptx-bounds="272 148 240 110">
+<rect x="272" y="148" width="240" height="110" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="288" y="198" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="288.00 158.80 431.20 50.40">{{KPI_2_VALUE}}</text>
+<text x="288" y="224" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="288.00 204.40 215.60 25.20">{{KPI_2_LABEL}}</text>
+<text x="288" y="246" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="288.00 226.40 229.97 25.20">{{KPI_2_CHANGE}}</text>
+</g>
+<g id="kpi-chip-3" data-pptx-bounds="520 148 240 110">
+<rect x="520" y="148" width="240" height="110" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="536" y="198" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="536.00 158.80 431.20 50.40">{{KPI_3_VALUE}}</text>
+<text x="536" y="224" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="536.00 204.40 215.60 25.20">{{KPI_3_LABEL}}</text>
+<text x="536" y="246" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="536.00 226.40 229.97 25.20">{{KPI_3_CHANGE}}</text>
+</g>
+<g id="kpi-chip-4" data-pptx-bounds="768 148 240 110">
+<rect x="768" y="148" width="240" height="110" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="784" y="198" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="784.00 158.80 431.20 50.40">{{KPI_4_VALUE}}</text>
+<text x="784" y="224" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="784.00 204.40 215.60 25.20">{{KPI_4_LABEL}}</text>
+<text x="784" y="246" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="784.00 226.40 229.97 25.20">{{KPI_4_CHANGE}}</text>
+</g>
+<g id="kpi-chip-5" data-pptx-bounds="1016 148 240 110">
+<rect x="1016" y="148" width="240" height="110" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="1032" y="198" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="1032.00 158.80 248.00 50.40">{{KPI_5_VALUE}}</text>
+<text x="1032" y="224" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="normal" data-pptx-frame="1032.00 204.40 215.60 25.20">{{KPI_5_LABEL}}</text>
+<text x="1032" y="246" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="1032.00 226.40 229.97 25.20">{{KPI_5_CHANGE}}</text>
+</g>
+<g id="insight-col-1" data-pptx-bounds="24 274 400 266">
+<rect x="24" y="274" width="400" height="266" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+<rect x="24" y="274" width="400" height="36" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="44" y="298" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="44.00 272.80 277.20 32.40">{{COL_1_TITLE}}</text>
+<text x="44" y="340" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 320.40 229.97 25.20">{{COL_1_LINE_1}}</text>
+<text x="44" y="368" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 348.40 229.97 25.20">{{COL_1_LINE_2}}</text>
+<text x="44" y="396" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 376.40 229.97 25.20">{{COL_1_LINE_3}}</text>
+<text x="44" y="424" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 404.40 229.97 25.20">{{COL_1_LINE_4}}</text>
+<text x="44" y="452" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="44.00 432.40 229.97 25.20">{{COL_1_LINE_5}}</text>
+<text x="44" y="496" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="44.00 456.80 459.95 50.40">{{COL_1_METRIC}}</text>
+<text x="44" y="522" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="44.00 502.40 316.21 25.20">{{COL_1_METRIC_LABEL}}</text>
+</g>
+<g id="insight-col-2" data-pptx-bounds="440 274 400 266">
+<rect x="440" y="274" width="400" height="266" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+<rect x="440" y="274" width="400" height="36" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="460" y="298" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="460.00 272.80 277.20 32.40">{{COL_2_TITLE}}</text>
+<text x="460" y="340" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 320.40 229.97 25.20">{{COL_2_LINE_1}}</text>
+<text x="460" y="368" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 348.40 229.97 25.20">{{COL_2_LINE_2}}</text>
+<text x="460" y="396" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 376.40 229.97 25.20">{{COL_2_LINE_3}}</text>
+<text x="460" y="424" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 404.40 229.97 25.20">{{COL_2_LINE_4}}</text>
+<text x="460" y="452" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="460.00 432.40 229.97 25.20">{{COL_2_LINE_5}}</text>
+<text x="460" y="496" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="460.00 456.80 459.95 50.40">{{COL_2_METRIC}}</text>
+<text x="460" y="522" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="460.00 502.40 316.21 25.20">{{COL_2_METRIC_LABEL}}</text>
+</g>
+<g id="insight-col-3" data-pptx-bounds="856 274 400 266">
+<rect x="856" y="274" width="400" height="266" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1" />
+<rect x="856" y="274" width="400" height="36" fill="#F7F7F7" stroke="none" stroke-width="1" />
+<text x="876" y="298" text-anchor="start" xml:space="preserve" font-size="18pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="876.00 272.80 277.20 32.40">{{COL_3_TITLE}}</text>
+<text x="876" y="340" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 320.40 229.97 25.20">{{COL_3_LINE_1}}</text>
+<text x="876" y="368" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 348.40 229.97 25.20">{{COL_3_LINE_2}}</text>
+<text x="876" y="396" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 376.40 229.97 25.20">{{COL_3_LINE_3}}</text>
+<text x="876" y="424" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 404.40 229.97 25.20">{{COL_3_LINE_4}}</text>
+<text x="876" y="452" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#4A4A4A" font-weight="normal" data-pptx-frame="876.00 432.40 229.97 25.20">{{COL_3_LINE_5}}</text>
+<text x="876" y="496" text-anchor="start" xml:space="preserve" font-size="28pt" fill="#C7000B" font-weight="bold" data-pptx-frame="876.00 456.80 404.00 50.40">{{COL_3_METRIC}}</text>
+<text x="876" y="522" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#6B6B6B" font-weight="normal" data-pptx-frame="876.00 502.40 316.21 25.20">{{COL_3_METRIC_LABEL}}</text>
+</g>
+<g id="action-bar" data-pptx-bounds="24 556 1232 104"><rect x="24" y="556" width="1232" height="104" fill="#F7F7F7" stroke="none" stroke-width="1" /><rect x="24" y="556" width="4" height="104" fill="#C7000B" stroke="none" stroke-width="1" /><text x="48" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="48.00 594.40 186.85 25.20">{{INSIGHT_1}}</text><text x="456" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="456.00 594.40 186.85 25.20">{{INSIGHT_2}}</text><text x="864" y="614.0" text-anchor="start" xml:space="preserve" font-size="14pt" fill="#1D1D1A" font-weight="bold" data-pptx-frame="864.00 594.40 186.85 25.20">{{INSIGHT_3}}</text></g>
+</svg>
